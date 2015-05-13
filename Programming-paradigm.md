@@ -2,21 +2,21 @@
 http://en.wikipedia.org/wiki/Programming_paradigm
 
 * Functional programming
-https://github.com/one-more-minute/Lazy.jl
+ - Lazy.jl https://github.com/one-more-minute/Lazy.jl
  - Functional Programming For The Rest of Us https://www.evernote.com/pub/drypot/fp-for-r-us#st=p&n=3bf0b06d-9b3f-4a7f-9bed-060607e0ca80
 
 * Metaprogramming
-http://julia.readthedocs.org/en/latest/manual/metaprogramming/
+ - http://julia.readthedocs.org/en/latest/manual/metaprogramming/
 
 * Reactive programming 
-https://github.com/JuliaLang/Reactive.jl
+ - Reactive.jl https://github.com/JuliaLang/Reactive.jl
 
 * Probabilistic programming
-https://github.com/zenna/Sigma.jl
+ - Sigma.jl https://github.com/zenna/Sigma.jl
 
 * Constraint programming
-https://github.com/JuliaOpt/JuMP.jl
+ - JuMP.jl https://github.com/JuliaOpt/JuMP.jl
  - Optimization in Julia https://www.philipithomas.com/video-optimization-in-julia/
 
 * Parallel computing
-http://julia.readthedocs.org/en/latest/manual/parallel-computing/
+ - http://julia.readthedocs.org/en/latest/manual/parallel-computing/
