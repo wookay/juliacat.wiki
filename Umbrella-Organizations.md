@@ -9,6 +9,6 @@
 * JuliaParallel – Parallel programming in Julia
 * JuliaGPU – GPU computing
 * JuliaOpt – Optimization
- - Convex Optimization in Julia (영상) https://www.youtube.com/watch?v=SoI0lEaUvTs [CVX.ipynb](http://nbviewer.ipython.org/github/juliakorea/presentations/blob/master/CVX/CVX.ipynb)
+ - Convex Optimization in Julia 영상: https://www.youtube.com/watch?v=SoI0lEaUvTs 슬라이드: [CVX.ipynb](http://nbviewer.ipython.org/github/juliakorea/presentations/blob/master/CVX/CVX.ipynb)
 * JuliaSparse – Sparse matrix solvers
 * JuliaDiff – Differentiation tools
