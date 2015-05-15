@@ -32,5 +32,6 @@
  - http://deepcumen.com/category/deep-learning/
 
 * 비젼 패턴인식
+ - https://github.com/maxruby/OpenCV.jl
  - http://www.navisphere.net/?cat=35
  - http://www.navisphere.net/?cat=27
