@@ -28,10 +28,8 @@
 
 * 머신러닝 딥러닝
  - https://github.com/josephmisiti/awesome-machine-learning#julia-general-purpose
- - http://deepcumen.com/category/machine-learning/
- - http://deepcumen.com/category/deep-learning/
+ - 머신러닝: http://deepcumen.com/category/machine-learning/ 딥러닝: http://deepcumen.com/category/deep-learning/
 
 * 비젼 패턴인식
  - https://github.com/maxruby/OpenCV.jl
- - http://www.navisphere.net/?cat=35
- - http://www.navisphere.net/?cat=27
+ - 패턴인식: http://www.navisphere.net/?cat=35 논문: http://www.navisphere.net/?cat=27
