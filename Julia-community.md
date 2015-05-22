@@ -1,4 +1,4 @@
-커뮤니티 http://julialang.org/community/
+커뮤니티 http://julialang.org/community/ & 관련 자료
 
 * 통계학 JuliaStats – Statistics
  - https://github.com/JuliaStats
@@ -17,6 +17,7 @@
  - https://github.com/JuliaParallel
 * JuliaGPU – GPU computing
  - https://github.com/JuliaGPU
+ - 듀랑고 OpenCL http://www.slideshare.net/suminb/durango-opencl
 
 * JuliaOpt – Optimization
  - http://www.juliaopt.org/
