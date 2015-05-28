@@ -29,6 +29,7 @@
 
 * 머신러닝 딥러닝
  - https://github.com/josephmisiti/awesome-machine-learning#julia-general-purpose
+ - https://github.com/soumith/NeuralNetworks.jl
  - 머신러닝: http://deepcumen.com/category/machine-learning/ 딥러닝: http://deepcumen.com/category/deep-learning/
 
 * 비젼 패턴인식
