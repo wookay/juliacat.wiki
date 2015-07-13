@@ -12,4 +12,4 @@
 # supplementary
  - scala Breeze https://github.com/scalanlp/breeze
  - python Numba https://github.com/numba/numba
- - lua torch https://github.com/soumith/cvpr2015/blob/master/cvpr-torch.pdf
+ - lua Torch https://github.com/soumith/cvpr2015/blob/master/cvpr-torch.pdf
