@@ -1,10 +1,11 @@
-# 
- - quant-econ http://quant-econ.net/python_or_julia.html http://quant-econ.net/about_lectures.html
+# julia vs python
  - FEB 24, 2015 https://jakevdp.github.io/blog/2015/02/24/optimizing-python-with-numpy-and-numba/
  - 8 Dec, 2014 http://www.quora.com/How-close-is-the-Julia-program-language-to-being-able-to-replace-the-Python-scientific-computing-stack-1-year-5-years-10-years-Whats-the-rough-sense-of-developers-and-other-knowledgeable-folks http://www.quora.com/How-do-Go-Scala-and-Julia-compare-with-each-other
  - June 29, 2014 https://sciencehouse.wordpress.com/2014/06/29/julia-vs-python/
  - January 16th, 2014 http://www.homolog.us/blogs/blog/2014/01/16/golang/
+ - 2014/01/13 http://matthewrocklin.com/blog/work/2014/01/13/Text-Benchmarks/
+ - February 20, 2013 Language War – Scala versus Python http://blog.zlemma.com/2013/02/20/language-war-at-zlemma-scala-versus-python-part-1/
 
-# 
- - Breeze https://github.com/scalanlp/breeze
- - Numba https://github.com/numba/numba
+# supplementary
+ - scala Breeze https://github.com/scalanlp/breeze
+ - python Numba https://github.com/numba/numba
