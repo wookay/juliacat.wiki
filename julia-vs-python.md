@@ -1,4 +1,5 @@
 # julia vs python
+ - March 8, 2015 https://mcturra2000.wordpress.com/2015/03/08/new-kids-go-julia-rust-vs-old-boys-c-haskell-lisp-python-smalltalk/
  - FEB 24, 2015 https://jakevdp.github.io/blog/2015/02/24/optimizing-python-with-numpy-and-numba/
  - 8 Dec, 2014 http://www.quora.com/How-close-is-the-Julia-program-language-to-being-able-to-replace-the-Python-scientific-computing-stack-1-year-5-years-10-years-Whats-the-rough-sense-of-developers-and-other-knowledgeable-folks http://www.quora.com/How-do-Go-Scala-and-Julia-compare-with-each-other
  - June 29, 2014 https://sciencehouse.wordpress.com/2014/06/29/julia-vs-python/
