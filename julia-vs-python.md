@@ -13,4 +13,5 @@
 # supplementary
  - scala Breeze https://github.com/scalanlp/breeze
  - python Numba https://github.com/numba/numba
+ - python PyPy http://j.mearie.org/post/5125952364/why-is-pypy-faster-than-cpython
  - lua Torch https://github.com/soumith/cvpr2015/blob/master/cvpr-torch.pdf
