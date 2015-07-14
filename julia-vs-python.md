@@ -7,7 +7,7 @@
  - January 17, 2014 http://slendermeans.org/language-wars.html
  - January 16th, 2014 http://www.homolog.us/blogs/blog/2014/01/16/golang/
  - 2014/01/13 http://matthewrocklin.com/blog/work/2014/01/13/Text-Benchmarks/
- - February 20, 2013 Language War – Scala versus Python http://blog.zlemma.com/2013/02/20/language-war-at-zlemma-scala-versus-python-part-1/
+ - February 20, 2013 http://blog.zlemma.com/2013/02/20/language-war-at-zlemma-scala-versus-python-part-1/
  - April 8, 2012 https://betamoore.wordpress.com/2012/04/08/random-links-r-vs-julia-scala-c-haskell/
 
 # supplementary
