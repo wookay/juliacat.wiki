@@ -78,5 +78,5 @@ true
 julia> fd = @cxx serialport_init(pointer("/dev/tty.usbmodem1411"), 9600)
 
 
-julia> @cxx close(fd);
+julia> @cxx close(fd)
 ```
