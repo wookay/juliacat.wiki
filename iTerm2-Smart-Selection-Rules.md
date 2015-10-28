@@ -1,4 +1,4 @@
-```
+```json
 {
   "Smart Selection Rules" : [
     {
