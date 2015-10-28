@@ -1,3 +1,4 @@
+```
 {
   "Smart Selection Rules" : [
     {
@@ -38,3 +39,4 @@
     }
   ]
 }
+```
