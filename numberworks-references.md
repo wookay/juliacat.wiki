@@ -9,3 +9,8 @@
 * Eigen Value, Eigen Vector
  - http://alexhwoods.com/2015/08/22/linear-algebra-in-julia/
  - https://www.khanacademy.org/math/linear-algebra/alternate_bases/eigen_everything/v/linear-algebra-example-solving-for-the-eigenvalues-of-a-2x2-matrix
+
+* Bayesian
+ - http://www.johnmyleswhite.com/notebook/2012/06/21/the-great-julia-rng-refactor/
+ - http://darkpgmr.tistory.com/119
+ - http://www.stat.ufl.edu/archived/casella/Talks/BayesRefresher.pdf
