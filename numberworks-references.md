@@ -14,3 +14,4 @@
  - http://www.johnmyleswhite.com/notebook/2012/06/21/the-great-julia-rng-refactor/
  - http://darkpgmr.tistory.com/119
  - http://www.stat.ufl.edu/archived/casella/Talks/BayesRefresher.pdf
+ - http://www.ibric.org/myboard/read.php?Board=sori&id=19818
