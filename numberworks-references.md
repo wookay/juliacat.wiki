@@ -6,6 +6,7 @@
  - http://www.exegetic.biz/blog/2015/10/monthofjulia-day-28-hypothesis-tests/
  - http://juliaeconomics.com/tag/p-values/
  - http://blog.minitab.com/blog/adventures-in-statistics/understanding-hypothesis-tests%3A-confidence-intervals-and-confidence-levels
+ - https://www.youtube.com/watch?v=HTZ8YKgD0MI
 
 * Eigen Value, Eigen Vector
  - http://alexhwoods.com/2015/08/22/linear-algebra-in-julia/
