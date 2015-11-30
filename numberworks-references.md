@@ -4,6 +4,7 @@
 
 * P Values
  - http://juliaeconomics.com/tag/p-values/
+ - http://blog.minitab.com/blog/adventures-in-statistics/understanding-hypothesis-tests%3A-confidence-intervals-and-confidence-levels
 
 * Eigen Value, Eigen Vector
  - http://alexhwoods.com/2015/08/22/linear-algebra-in-julia/
