@@ -34,3 +34,20 @@ julia> np.mean(a)
 2.0
 
 ```
+
+```
+julia> reval("""
+            f <- function(n) {
+              return (n+1)
+            }
+       """)
+RCall.RObject{RCall.ClosSxp}
+function (n)
+{
+    return(n + 1)
+}
+
+
+julia> rcopy(rcall(:f, 2))
+3.0
+```
