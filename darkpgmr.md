@@ -163,18 +163,23 @@ http://darkpgmr.tistory.com/105
 # [선형대수학 #4] 특이값 분해(Singular Value Decomposition, SVD)의 활용
 http://darkpgmr.tistory.com/106
 
-SVD
+* SVD
  - 행렬을 대각화하는 한 방법
  - 모든 m x n 행렬에 대해 적용 가능
  -  pseudo inverse를 계산하는 가장 효율적인 방법 중 하나
+
 * singular matrix (특이행렬)
  - det(A) = 0인 정방행렬
+
 * full SVD
  - 행렬 m×n 행렬 A를 SVD로 분해 (m > n)
+
 * reduced SVD
  - thin SVD, compact SVD, truncated SVD
+
 * pseudo inverse
  - 임의의 m x n 행렬에 대해서 정의
+
 * least square method
  - pseudo inverse를 이용하여 해를 구함
 
