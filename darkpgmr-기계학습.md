@@ -45,3 +45,5 @@ http://darkpgmr.tistory.com/119
 * 눈앞의 사람이 누구인지를 확률적으로 알아내는 방법
  - likelihood : P(눈앞의사람|철수) 철수가 눈앞의사람의 형상을 나타낼 확률
  - posterior : P(철수|눈앞의사람) 눈앞의사람의 형상을 나타내는 사람이 철수일 확률
+
+<< [[darkpgmr]]
