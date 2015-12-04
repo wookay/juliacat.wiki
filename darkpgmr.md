@@ -123,6 +123,7 @@ julia> det(A)
 0.0
 ```
 
+* 길이 1인 정육면체를 변환시키면 부피가 7인 평행육면체로 변환
 ```
 julia> A = [2 2 1; -1 1 0; 3 0 -1]
 3x3 Array{Int64,2}:
@@ -134,6 +135,7 @@ julia> det(A)
 -7.0
 ```
 
+* 3차원의 경우에는 det(A) = 0이면 동일 평면상의 점들로 변환됨
 ```
 julia> A = [2 2 1; -1 1 0; 0 0 0]
 3x3 Array{Int64,2}:
@@ -143,4 +145,67 @@ julia> A = [2 2 1; -1 1 0; 0 0 0]
 
 julia> det(A)
 0.0
+```
+
+# [선형대수학 #3] 고유값과 고유벡터 (eigenvalue & eigenvector)
+http://darkpgmr.tistory.com/105
+
+* 어떤 행렬에 대해 고유값은 유일하게 결정되지만 고유벡터는 유일하지 않기 때문
+* 정방행렬 중에서도 일부 행렬에 대해서만 적용 가능한 대각화 방법
+* symmetric matrix (대칭행렬)
+ - 항상 고유값 대각화가 가능
+ - 직교행렬(orthogonal matrix)로 대각화가 가능
+ - 특이값분해(SVD), 주성분분석(PCA) 등에서 가장 기본이 되는 성질로 활용
+* orthogonal matrix (직교행렬)
+ - 자신의 전치행렬(transpose)를 역행렬로 갖는 정방행렬
+ - 열벡터들은 서로 orthonomal(정규직교)
+
+# [선형대수학 #4] 특이값 분해(Singular Value Decomposition, SVD)의 활용
+http://darkpgmr.tistory.com/106
+
+SVD
+ - 행렬을 대각화하는 한 방법
+ - 모든 m x n 행렬에 대해 적용 가능
+ -  pseudo inverse를 계산하는 가장 효율적인 방법 중 하나
+* singular matrix (특이행렬)
+ - det(A) = 0인 정방행렬
+* full SVD
+ - 행렬 m×n 행렬 A를 SVD로 분해 (m > n)
+* reduced SVD
+ - thin SVD, compact SVD, truncated SVD
+* pseudo inverse
+ - 임의의 m x n 행렬에 대해서 정의
+* least square method
+ - pseudo inverse를 이용하여 해를 구함
+
+# [선형대수학 #5] 선형연립방정식 풀이
+http://darkpgmr.tistory.com/108
+
+```
+julia> A = [1 3.5 1; 2 4.3 1; 3 7.2 1; 4 8.0 1]
+4x3 Array{Float64,2}:
+ 1.0  3.5  1.0
+ 2.0  4.3  1.0
+ 3.0  7.2  1.0
+ 4.0  8.0  1.0
+
+julia> U,S,V = svd(A)
+(
+4x3 Array{Float64,2}:
+ -0.276574   0.82045    -0.0191787
+ -0.360731   0.200903    0.761256
+ -0.586348   0.0923116  -0.630615
+ -0.670505  -0.527236    0.14982  ,
+
+[13.405223731206739,0.8653898605797355,0.3620457229374691],
+3x3 Array{Float64,2}:
+ -0.405745  -0.704598   0.582162
+ -0.902998   0.21056   -0.374511
+ -0.1413     0.677647   0.721684)
+
+julia> S
+3-element Array{Float64,1}:
+ 13.4052
+  0.86539
+  0.362046
 ```
