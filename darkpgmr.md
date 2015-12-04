@@ -1,0 +1,23 @@
+* http://darkpgmr.tistory.com/
+
+
+# [선형대수학 #2] 역행렬과 행렬식(determinant)
+http://darkpgmr.tistory.com/104
+
+```
+julia> A = [1 2; -1 3]
+2x2 Array{Int64,2}:
+  1  2
+ -1  3
+
+julia> det(A)
+5.0
+
+julia> A = [1 -1; -2 1]
+2x2 Array{Int64,2}:
+  1  -1
+ -2   1
+
+julia> det(A)
+-1.0
+```
