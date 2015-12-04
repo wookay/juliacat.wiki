@@ -1,3 +1,4 @@
+category/기계학습
 http://darkpgmr.tistory.com/category/%EA%B8%B0%EA%B3%84%ED%95%99%EC%8A%B5
 
 # 최소자승법 이해와 다양한 활용예 (Least Square Method)
