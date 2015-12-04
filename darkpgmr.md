@@ -21,3 +21,21 @@ julia> A = [1 -1; -2 1]
 julia> det(A)
 -1.0
 ```
+
+```
+julia> A = [-2 -1; 2 1]
+2x2 Array{Int64,2}:
+ -2  -1
+  2   1
+
+julia> det(A)
+0.0
+
+julia> A = [2 -1; -2 1]
+2x2 Array{Int64,2}:
+  2  -1
+ -2   1
+
+julia> det(A)
+0.0
+```
